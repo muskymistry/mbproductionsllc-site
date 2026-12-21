@@ -37,3 +37,5 @@ nav{margin-left:auto;display:flex;gap:20px;font-size:15.5px}
 .page h1{font-size:clamp(28px,4vw,36px)}
 footer nav{margin:10px 0 0}
 @media (max-width:560px){header .wrap{flex-wrap:wrap} nav{margin-left:0}}
+.about p{max-width:680px;margin:0 0 14px;font-size:17px;line-height:1.6}
+.about .lead{font-size:20px;color:inherit;font-weight:600}
